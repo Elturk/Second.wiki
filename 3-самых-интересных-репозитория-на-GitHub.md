@@ -1,3 +1,3 @@
 1. Репозиторий [Socket](https://github.com/floatinghotpot/socket.io-unity) - дает первоначальные инструменты для понимания технологий игр. Для любителей компьютерных игр.
-2. Flutter - (Flutter)[Flutter](https://github.com/flutter/flutter) это мобильное приложение Google SDK для создания высококачественных интерфейсов на iOS и Android.
+2. [Flutter - ](https://github.com/flutter/flutter) это мобильное приложение Google SDK для создания высококачественных интерфейсов на iOS и Android.
 3. Pascal - ([Turbo Pascal](https://github.com/lkesteloot/turbopascal)) объектно-ориентированный язык программирования для OS Microsoft Dos.
